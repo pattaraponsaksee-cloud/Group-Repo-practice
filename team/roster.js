@@ -3,6 +3,7 @@ const roster = [
   { name: "26_Bank", role: "Leader" },
   { name: "Por", role: "Developer" }, 
   { name: "Saokee", role: "member" },
+  { name: "Paifon", role: "member"},
 ];
 
 export default roster;
