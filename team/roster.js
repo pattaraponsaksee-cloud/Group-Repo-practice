@@ -4,7 +4,7 @@ const roster = [
   { name: "Paifon", role: "member"},
   { name: "Por", role: "Developer" }, 
   { name: "Saokee", role: "member" },
-  { name: "ThanaousT",role:"member"}
+  { name: "Thanat",role:"member"}
 ];
 
 export default roster;
