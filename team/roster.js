@@ -2,6 +2,7 @@
 const roster = [
   { name: "26_Bank", role: "Leader" },
   { name: "Ada", role: "author" },
+  { name: "Por", role: "Developer" }, 
   { name: "Saokee", role: "member" },
 ];
 
